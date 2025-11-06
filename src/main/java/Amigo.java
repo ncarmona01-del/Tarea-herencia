@@ -1,0 +1,2 @@
+class Amigo extends Persona {
+}
